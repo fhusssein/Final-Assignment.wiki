@@ -1,0 +1,5 @@
+Welcome to the Final-Assignment wiki!
+
+Benefits of a Private Repository
+
+A proprietary license can be installed in the repository. This ensures the code belongs to the repository owner and not the developer. The code in the repository is confidential as the code is stored in a private repository and can only be viewed by the repository owner. This prevents online users from either stealing the code, using bug trackers to discover vulnerabilities in the code to later exploit. Even if the code has been lost on a home device so long as it is on the repository a backup can be created. Developers can be added and removed with ease allowing complete control of the repository to the owner. Edits made on the code can be tracked and associated with developer that made the change allowing the owner to view these edits.
